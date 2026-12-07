@@ -1,5 +1,5 @@
-- Full Stack Software Developer
-- 👀 MERN stack Developer
+- Systems Engineer - core engine mapmyindia
+- c++, qt
 - leetcode : https://leetcode.com/saurabhksingh7542
 
 
